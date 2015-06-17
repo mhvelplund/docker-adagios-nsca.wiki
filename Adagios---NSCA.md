@@ -1,6 +1,6 @@
 This image is an extension of [pschmitt/adagios](https://registry.hub.docker.com/u/pschmitt/adagios/) that adds configuration for passive checking with NSCA. See **pschmitt**'s repository for extra configuration options. Note that the Adagios admin username must be "admin" for this container, and that using Git repos is autoenabled.
 
-# NSClient++
+## NSClient++
 To work, install [NSClient++](http://www.nsclient.org/download/0-4-3/) on a widows host. Remember to add the common check modules and NSCA during setup.
 
 Then add the text below to ``nsclient.ini``. FRemember to replace the IP at 
@@ -82,6 +82,6 @@ Restart the NSClient++ service after editing the INI file.
     file name = ${exe-path}/nsclient.log
     level = warn
 
-# Adding a host
+## Adding a host
 
 When NSClient is up and running, go to the Adagios configuration and add a host to the ``passive_windows`` hostgroup. Use the existing ``NEUROMANCER`` host as a template. Once you have at least one host defined, you can remove the ``NEUROMANCER`` host.
