@@ -1,3 +1,4 @@
+# Nagios, Adagios, & NSCA
 This image is an extension of [pschmitt/adagios](https://registry.hub.docker.com/u/pschmitt/adagios/) that adds configuration for passive checking with NSCA. See **pschmitt**'s repository for extra configuration options. Note that the Adagios admin username must be "admin" for this container, and that using Git repos is autoenabled.
 
 ## NSClient++
